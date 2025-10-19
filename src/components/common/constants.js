@@ -1,0 +1,5 @@
+export const NO_REPO_FOUND= "No repositories found."
+export const SOMETHING_WENT_WRONG = "Something went wrong!"
+export const NO_DESP_AVAILABLE = "No description available."
+export const REPO_NOT_FOUND = "Repository not found."
+export const FAILED_FETCH_DATA = "Failed to fetch data"
