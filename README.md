@@ -113,6 +113,10 @@ src/
 ├── api/
 │   └── github.js          # GitHub API integration
 ├── components/
+│   ├── __tests__/         # Test files for components
+│   │   ├── RepoDetails.test.jsx
+│   │   ├── RepoItem.test.jsx
+│   │   └── RepoList.test.jsx
 │   ├── common/
 │   │   ├── ErrorModal.jsx # Reusable error display
 │   │   ├── Layout.jsx     # Page layout wrapper
@@ -126,6 +130,7 @@ src/
 │   └── useApi.js          # Custom hook for API calls
 ├── routes/
 │   └── AppRoutes.jsx      # Route configuration
+├── setupTests.js          # Test configuration and polyfills
 ├── App.jsx                # Main app component
 ├── App.css                # Global styles
 └── main.jsx               # React entry point
