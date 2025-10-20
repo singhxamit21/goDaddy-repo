@@ -51,6 +51,34 @@ The production-ready files will be in the `dist` folder.
 npm run preview
 ```
 
+## Testing
+
+### Run Tests
+
+```bash
+# Run all tests
+npm test
+
+# Run tests in watch mode
+npm run test:watch
+
+# Run tests with coverage report
+npm run test:coverage
+```
+
+### Test Structure
+
+Tests are located in `src/components/__tests__/` directory:
+- `RepoItem.test.jsx` - Tests for individual repository card component
+- `RepoList.test.jsx` - Tests for repository list with virtualization
+- `RepoDetails.test.jsx` - Tests for detailed repository view
+
+All components are tested for:
+- Rendering with various props and states
+- User interactions (clicks, navigation)
+- Error handling and edge cases
+- Loading states and empty states
+
 ## Library Choices
 
 ### Core Libraries
@@ -71,6 +99,12 @@ npm run preview
 ### Configuration
 
 - **dotenv** - Environment variable management for secure API configuration and different deployment environments
+
+### Testing
+
+- **Jest** - Comprehensive JavaScript testing framework with excellent React support, snapshot testing, and code coverage
+- **React Testing Library** - User-centric testing utilities that encourage good testing practices by testing components from the user's perspective
+- **@testing-library/user-event** - Advanced simulation of user interactions for more realistic test scenarios
 
 ## Project Structure
 
@@ -96,7 +130,6 @@ src/
 ├── App.css                # Global styles
 └── main.jsx               # React entry point
 ```
-
 
 ## API Information
 
